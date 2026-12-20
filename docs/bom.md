@@ -54,6 +54,26 @@ Same radio family as the sensor node, plus:
 A cellular modem that stays attached all day spends more energy than the
 leaf nodes. Power it down between posts when the log can wait.
 
+### Sleeping LTE-M cellular gateway
+
+Low-power alternative to a Starlink terminal for a site that can wait
+between posts.
+
+| Part | Why |
+| --- | --- |
+| LILYGO T-SIM7080G-S3 | ESP32-S3 + SIM7080G LTE-M / NB-IoT modem + GNSS on one board. Sleeps between posts. |
+| Add-on SX1262 915 MHz LoRa module | The T-SIM7080G-S3 has no onboard LoRa radio. Wire an SPI breakout (Waveshare Core1262-868M, Ebyte E22-900M22S, or a similar SX1262 SPI module) + 915 MHz SMA antenna to the ESP32-S3 so it can hear the farm channel. |
+| Single IoT SIM (1NCE, Soracom, Hologram, or similar) | One SIM backhauls all sleeping LoRa leaf nodes on the property. No per-sensor SIM fees. |
+
+Winter power: the board's built-in 18650 holder/charger is standard 4.2 V
+Li-ion with no low-temperature cutoff. For sub-freezing outdoor installs,
+bypass it and feed the board from an external LiFePO4 pack with a
+cold-charge cutoff charger that suspends charge at or below 0 °C (for
+example a BQ25798 with the NTC connected) and a rigid ETFE solar panel.
+
+The same board + SX1262 also works as a standalone isolated node for a
+distant stock tank or headgate that sits miles outside farm LoRa range.
+
 ## Walk-over deck
 
 Four shear-beam cells under a low-profile platform in the water alley,

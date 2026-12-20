@@ -78,6 +78,11 @@ NTC-gated LiFePO4 charger). See [`docs/bom.md`](docs/bom.md) and
 A Starlink Mini averages about 25–40 W, or about 600–960 Wh/day if it
 stays on. Size the gateway power system for that load.
 
+For a site without Starlink power, a LILYGO T-SIM7080G-S3 + add-on SX1262
+LoRa module is a low-power solar/LTE-M gateway alternative. The same board
+also works as a standalone isolated node for a distant stock tank or
+headgate miles outside farm LoRa range. See [`docs/bom.md`](docs/bom.md).
+
 ## Protocol
 
 [`protocol/frame-spec.md`](protocol/frame-spec.md) defines magic `OF`,

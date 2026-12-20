@@ -5,6 +5,12 @@ walk-over scales, and livestock collars sleep. Optional solar relays sit
 on ridges and stay awake. The gateway backhauls through one Starlink
 terminal or a sleeping cellular modem.
 
+A concrete low-power solar/LTE-M gateway is a LILYGO T-SIM7080G-S3
+(ESP32-S3 + SIM7080G LTE-M / NB-IoT + GNSS) with an add-on SX1262 LoRa
+module, since the board has no onboard LoRa. The same board also works as
+a standalone isolated node for a distant stock tank or headgate miles
+outside farm LoRa range. See [BOM](bom.md#sleeping-lte-m-cellular-gateway).
+
 ```mermaid
 flowchart TB
   subgraph leaves ["Sleeping leaf nodes"]

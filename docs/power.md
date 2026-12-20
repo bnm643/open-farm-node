@@ -44,6 +44,18 @@ from this repository. A 100 W panel and four full-sun hours is about
 a real off-grid array for the gateway site. Prefer a terminal that is
 already powered for other reasons when that is true.
 
+## Sleeping LTE-M gateway
+
+A LILYGO T-SIM7080G-S3 with an add-on SX1262 LoRa module is the low-power
+solar/LTE-M alternative to Starlink. It sleeps between posts, so a
+node-sized solar setup is realistic where a Starlink Mini is not.
+Measure the sleep and attach current on the finished unit.
+
+The board's built-in 18650 holder/charger is standard 4.2 V Li-ion with
+no low-temperature cutoff. For sub-freezing outdoor installs, bypass it
+and feed an external LiFePO4 pack through a cold-charge cutoff charger
+(for example a BQ25798) from a rigid ETFE panel.
+
 ## Gateway radio
 
 An outdoor 8-channel gateway is a continuous load of its own, often on
