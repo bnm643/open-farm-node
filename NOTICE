@@ -1,0 +1,17 @@
+open-farm-node
+Copyright (c) 2026 Contributors
+
+Software, documentation, protocol specifications, and hardware designs in
+this repository, including the OpenSCAD enclosure files, are licensed under
+the MIT + NO CLAUDE License (MITNC-1.0). See LICENSE.
+
+This repository interoperates with two sibling projects by documented
+packet tags and GitHub URLs. It does not include their source, firmware,
+or hardware files:
+
+- open-irrigation-node — https://github.com/bnm643/open-irrigation-node
+- open-virtual-fence — https://github.com/bnm643/open-virtual-fence
+
+Those projects keep their own licenses. This repository handles radio,
+telemetry, scale, and gateway framing. Fence enforcement lives on the
+collar described by open-virtual-fence.

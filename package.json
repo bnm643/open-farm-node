@@ -1,0 +1,16 @@
+{
+  "name": "open-farm-node",
+  "version": "0.1.0",
+  "description": "Unified farm T-post sensor, water meter, relay, and virtual-fence collar LoRa network with a single Starlink or cellular gateway.",
+  "type": "module",
+  "private": true,
+  "license": "LicenseRef-MITNC-1.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test software/test/*.test.js",
+    "codec:demo": "node software/codec/cli.js demo",
+    "gateway:demo": "node software/gateway/cli.js demo"
+  }
+}

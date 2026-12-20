@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+*.stl
+*.3mf
+*.gcode
+.DS_Store
+*.log
+.openscad-cache/
